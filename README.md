@@ -153,9 +153,9 @@ SOLID           █████████████████████�
 Multithreading  ████████████████████████████  ✅ Complete
 LinkedList      ████████████████████████████  ✅ Complete
 Graphs          ██████████░░░░░░░░░░░░░░░░░░  🔄 In Progress
-Sliding Window  ██████████████████░░░░░░░░░░  🔄 In Progress
-Two Pointer     ░░░░░░░░░░░░░░░░░░░░░░░░░░░░  🔜 Coming Soon
-Dynamic Prog.   ░░░░░░░░░░░░░░░░░░░░░░░░░░░░  🔜 Coming Soon
+Sliding Window  ██████████████████████████░░  🔄 In Progress
+Two Pointer     ████████████████████████░░░░  🔜 Coming Soon
+Dynamic Prog.   ██████░░░░░░░░░░░░░░░░░░░░░░  🔜 Coming Soon
 ```
 
 ---
