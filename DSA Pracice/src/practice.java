@@ -1,5 +1,3 @@
-
-
 public class practice implements Runnable {
 
     @Override
@@ -9,12 +7,12 @@ public class practice implements Runnable {
 
 
     public static void main(String[] args) {
-
 //        Thread t = new Thread(new practice());
 //        t.start();
 
         Thread t2 = new Thread(()-> System.out.println("Hello from lambda thread!"+ Thread.currentThread().getState()));
         t2.start();
+
     }
 }
 
